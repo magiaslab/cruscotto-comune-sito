@@ -1,10 +1,12 @@
 /**
  * Aggiorna le copie locali del kit dati per la scuola.
- * Legge solo /api/pubblico/ dei cruscotti della rete (consentito dal loro robots.txt).
+ * Legge /api/pubblico/ dei cruscotti della rete (consentito dal loro robots.txt) e, per gli anni
+ * che lì mancano, l'API REST di Cruscotto Italia. Serve Node 22.18+.
  * Se un cruscotto non risponde, la copia precedente resta al suo posto.
  * Uso: npm run scuola:kit
  */
 import { readFile, writeFile } from "node:fs/promises";
+import { USER_AGENT, aggiungiAnni } from "../src/lib/scuola-anni.ts";
 
 const FILE = new URL("../src/data/scuola/kit.json", import.meta.url);
 const CSV_DIR = new URL("../public/scuola/kit/", import.meta.url);
@@ -21,7 +23,7 @@ const vecchio = JSON.parse(await readFile(FILE, "utf8").catch(() => '{"comuni":[
 const comuni = [];
 for (const c of COMUNI) {
   try {
-    const res = await fetch(`${c.sito}/api/pubblico/kpi`, { signal: AbortSignal.timeout(30000) });
+    const res = await fetch(`${c.sito}/api/pubblico/kpi`, { headers: { "User-Agent": USER_AGENT }, signal: AbortSignal.timeout(30000) });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const kpi = await res.json();
     // Un codice ISTAT sbagliato non dà errore: dà i numeri di un altro comune.
@@ -29,6 +31,7 @@ for (const c of COMUNI) {
       throw new Error(`risponde ${kpi?.anagrafica?.nome ?? "niente"}, atteso ${c.nome}`);
     }
     delete kpi.meteo_italiameteo;
+    if (!(await aggiungiAnni(kpi, c.istat))) throw new Error("anni non disponibili");
     comuni.push({ ...c, scaricatoIl: new Date().toISOString().slice(0, 10), kpi });
     console.log(`ok  ${c.nome}`);
   } catch (e) {
@@ -38,20 +41,22 @@ for (const c of COMUNI) {
   }
 }
 try {
-  const res = await fetch(`${COMUNI[0].sito}/api/pubblico/confronto`, { signal: AbortSignal.timeout(30000) });
+  const res = await fetch(`${COMUNI[0].sito}/api/pubblico/confronto`, { headers: { "User-Agent": USER_AGENT }, signal: AbortSignal.timeout(30000) });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const r = (await res.json()).data.comuni.find((x) => x.istat === PARZIALE.istat);
   if (r?.nome !== PARZIALE.nome || !r.popolazione) throw new Error("riga assente o diversa");
+  const kpi = {
+    anagrafica: { istat: r.istat, nome: r.nome, provincia_sigla: "LI", regione: "Toscana" },
+    demografia: { popolazione: r.popolazione, eta_media: r.etaMedia, indice_vecchiaia: r.indiceVecchiaia },
+    ambiente: { raccolta_differenziata_pct: r.rdPct, rifiuti_kg_per_abitante: r.rifiutiKgAb },
+  };
+  if (!(await aggiungiAnni(kpi, PARZIALE.istat))) throw new Error("anni non disponibili");
   comuni.push({
     ...PARZIALE,
     sito: COMUNI[0].sito,
     parziale: true,
     scaricatoIl: new Date().toISOString().slice(0, 10),
-    kpi: {
-      anagrafica: { istat: r.istat, nome: r.nome, provincia_sigla: "LI", regione: "Toscana" },
-      demografia: { popolazione: r.popolazione, eta_media: r.etaMedia, indice_vecchiaia: r.indiceVecchiaia },
-      ambiente: { raccolta_differenziata_pct: r.rdPct, rifiuti_kg_per_abitante: r.rifiutiKgAb },
-    },
+    kpi,
   });
   console.log(`ok  ${PARZIALE.nome} (parziale)`);
 } catch (e) {

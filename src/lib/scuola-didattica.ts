@@ -57,7 +57,7 @@ export const DIDATTICA: Didattica[] = [
       "Guarda chi lo pubblica, di quando è e che licenza ha.",
       "Compila la scheda. Se una cosa non è scritta, scrivi «non dichiarato».",
     ],
-    link: [{ href: "https://www.dati.gov.it/", label: "dati.gov.it, il portale dei dati aperti" }, KIT],
+    link: [{ href: "https://www.dati.gov.it/", label: "dati.gov.it, il portale dei dati aperti" }, KIT, { href: "https://cruscotto-italia.dati.gov.it/data/demografia/049018.json", label: "Un dato aperto da vicino: la popolazione di San Vincenzo in JSON" }],
     mappa: ["Dato", "È online?", "Un computer lo legge?", "La licenza permette il riuso?", "È gratis?", "Dato aperto"],
     glossario: ["dato-aperto", "licenza", "csv", "dataset"],
     base: {
@@ -76,7 +76,7 @@ export const DIDATTICA: Didattica[] = [
       [
         { min: 10, titolo: "Apertura", testo: "Proietta la slide 2. «Questo numero chi lo ha scritto? Di quando è?» Scrivi le risposte alla lavagna senza correggerle." },
         { min: 15, titolo: "Mini-lezione", testo: "Dato, informazione, opinione. Poi le quattro condizioni del dato aperto. Le cinque stelle solo se avanza tempo." },
-        { min: 25, titolo: "Prova insieme", testo: "Tutta la classe compila una scheda sullo stesso file: il CSV di San Vincenzo del kit. Così la scheda è chiara prima di lavorare da soli." },
+        { min: 25, titolo: "Prova insieme", testo: "Tutta la classe compila una scheda sullo stesso file: la popolazione di San Vincenzo nell'API di Cruscotto Italia (link nella pagina studenti). Fonte e periodo sono scritti nel file, nelle voci che iniziano con il trattino basso. Se la rete cade, usa il CSV del kit. Così la scheda è chiara prima di lavorare da soli." },
         { min: 5, titolo: "Chiusura", testo: "«Che cosa ci serve sapere per fidarci di un numero?» Annota tre risposte: aprono il modulo 2." },
       ],
       [
@@ -93,13 +93,15 @@ export const DIDATTICA: Didattica[] = [
       { titolo: "Tre cose diverse", punti: ["Dato: 6.342 abitanti", "Informazione: è un comune piccolo", "Opinione: è troppo piccolo"] },
       { titolo: "Un dato è aperto se…", punti: ["è online", "un computer lo sa leggere", "la licenza permette di riusarlo", "è gratis"] },
       { titolo: "Pubblico non vuol dire aperto", punti: ["PDF del bilancio sul sito: pubblico", "Lo stesso bilancio in CSV con licenza CC BY: aperto"] },
+      { titolo: "Dentro un file di dati", punti: ["_source: chi conta (ISTAT)", "_riferimento: 1 gennaio 2026 (stima)", "popolazione_totale: 6342", "Prima chi e quando, poi il numero"] },
       { titolo: "Adesso tocca a voi", punti: ["Trovate un dato sul comune, sulla provincia o sulla regione", "Compilate la scheda 1", "Se una cosa non è scritta: «non dichiarato»"] },
       { titolo: "Da portare a casa", punti: ["Un dato non è aperto perché è online.", "È aperto se qualcuno ti ha dato il permesso di riusarlo."] },
     ],
     soluzioni: [
       { domanda: "Esempio di scheda: titolo ed ente", risposta: "Indicatori del comune di San Vincenzo. Li raccoglie AgID con Cruscotto Italia; ogni numero ha poi il suo produttore (ISTAT, ISPRA, MEF…)." },
       { domanda: "Periodo", risposta: "Dipende dalla riga: popolazione al 1° gennaio 2026 (stima), redditi 2024. Un solo file può contenere anni diversi: è la cosa da far notare." },
-      { domanda: "Formato e stelle", risposta: "CSV, quindi tre stelle: strutturato e non proprietario. Non quattro, perché le singole voci non hanno un indirizzo stabile." },
+      { domanda: "Scheda sul file dell'API", risposta: "Popolazione residente di San Vincenzo: 6.342. Produce ISTAT, pubblica AgID con Cruscotto Italia. Periodo: 1° gennaio 2026 (stima). Formato JSON, leggibile da un programma. La licenza CC BY 4.0 è nella pagina delle API: _source e _riferimento non bastano, va cercata." },
+      { domanda: "Formato e stelle del CSV", risposta: "CSV, quindi tre stelle: strutturato e non proprietario. Non quattro, perché le singole voci non hanno un indirizzo stabile." },
       { domanda: "Licenza", risposta: "CC BY 4.0, dove non è indicato diversamente. Si può riusare citando la fonte." },
       { domanda: "Errore tipico", risposta: "Scrivere «libera» quando la licenza manca. La risposta giusta è «non dichiarata», e quel dato non si può riusare." },
     ],
@@ -185,7 +187,7 @@ export const DIDATTICA: Didattica[] = [
         { id: "simili", etichetta: "Perché sono simili", avvio: "Sono simili perché " },
         { id: "pop", etichetta: "Popolazione dei tre comuni" },
         { id: "rd", etichetta: "Raccolta differenziata dei tre comuni (%)" },
-        { id: "frase", etichetta: "Una frase sul confronto, con l'anno se c'è", avvio: "Il comune che differenzia di più è ", righe: 2 },
+        { id: "frase", etichetta: "Una frase sul confronto, con l'anno", avvio: "Il comune che differenzia di più è ", righe: 2 },
         { id: "inganna", etichetta: "Un titolo che inganna", righe: 2 },
         { id: "corretto", etichetta: "Lo stesso titolo, corretto", righe: 2 },
         { id: "manca", etichetta: "Un numero che non ho trovato", avvio: "Non ho trovato " },
@@ -218,9 +220,9 @@ export const DIDATTICA: Didattica[] = [
     ],
     soluzioni: [
       { domanda: "Tabella dei tre comuni", risposta: "È nel kit, già compilata. Di Castagneto Carducci mancano reddito, suolo e fibra: vanno segnati come mancanti, non stimati." },
-      { domanda: "Raccolta differenziata", risposta: "Campiglia Marittima 74,1%, San Vincenzo 47,9%, Castagneto Carducci 41,4%. Nel kit l'anno non c'è: va cercato nel Catasto rifiuti ISPRA." },
+      { domanda: "Raccolta differenziata", risposta: "Campiglia Marittima 74,1%, San Vincenzo 47,9%, Castagneto Carducci 41,4%. Anno 2024, fonte ISPRA." },
       { domanda: "Titolo tendenzioso", risposta: "«A San Vincenzo ogni abitante produce quasi il triplo dei rifiuti di Campiglia»: 1.380 kg contro 500. Il conto è giusto, la lettura no." },
-      { domanda: "Titolo corretto", risposta: "«A San Vincenzo 1.380 kg di rifiuti per residente: ma nel conto dei rifiuti ci sono anche quelli dei turisti, nel denominatore no»." },
+      { domanda: "Titolo corretto", risposta: "«A San Vincenzo 1.380 kg di rifiuti per residente nel 2024 (ISPRA): ma nel conto dei rifiuti ci sono anche quelli dei turisti, nel denominatore no»." },
       { domanda: "Perché l'indice turistico è passato da 226,6 a 299,3?", risposta: "Le strutture contate sono passate da 203 a 1.137. Un salto così fa pensare a un cambio di che cosa si conta: prima di scrivere «boom di posti letto» si controlla la definizione alla fonte." },
     ],
   },
@@ -422,7 +424,7 @@ export const DIDATTICA: Didattica[] = [
       "Cerca lo stesso numero nella fonte primaria e confronta.",
       "Prova la pagina con il tasto Tab e con lo zoom al 200%. Scrivi che cosa non va.",
     ],
-    link: [{ href: "/scuola/fonti", label: "Fonti spiegate per la classe" }, KIT],
+    link: [{ href: "/scuola/fonti", label: "Fonti spiegate per la classe" }, KIT, { href: "https://cruscotto-italia.dati.gov.it/data/territorio/049018.json", label: "Rifiuti e suolo di San Vincenzo con gli anni, in JSON" }],
     mappa: ["Numero sul cruscotto", "Fonte primaria", "Stesso anno?", "Stesso valore?", "Correggo o segnalo"],
     glossario: ["fonte-primaria", "endpoint", "metadato"],
     base: {
@@ -525,7 +527,7 @@ export const DIDATTICA: Didattica[] = [
     ],
     soluzioni: [
       { domanda: "Domanda", risposta: "Ci siamo chiesti se San Vincenzo produce davvero più rifiuti dei comuni vicini." },
-      { domanda: "Dato", risposta: "1.380 kg per abitante. Fonte: ISPRA, tramite Cruscotto Italia. L'anno non è indicato nel kit: va verificato." },
+      { domanda: "Dato", risposta: "1.380 kg per abitante. Fonte: ISPRA, tramite Cruscotto Italia. Anno 2024." },
       { domanda: "Contesto", risposta: "Si divide per i residenti, ma d'estate i rifiuti li fanno anche i turisti: ci sono 299 posti letto ogni 100 residenti (2025)." },
       { domanda: "Confronto", risposta: "Campiglia Marittima 500 kg, Castagneto Carducci 1.030 kg." },
       { domanda: "Limite", risposta: "Non abbiamo i rifiuti mese per mese, quindi non possiamo dire quanto pesa l'estate." },

@@ -1,10 +1,12 @@
+import { USER_AGENT } from "@/lib/scuola-anni";
+
 /** Cruscotto Italia (AgID) dal server: stesso endpoint pubblico usato dal template. */
 const ENDPOINT = process.env.CRUSCOTTO_ITALIA_MCP ?? "https://cruscotto-italia-mcp.agid.workers.dev/mcp";
 
 export async function chiamaCruscottoItalia(tool: string, args: Record<string, unknown>): Promise<Record<string, unknown>> {
   const res = await fetch(ENDPOINT, {
     method: "POST",
-    headers: { "Content-Type": "application/json", Accept: "application/json, text/event-stream" },
+    headers: { "Content-Type": "application/json", Accept: "application/json, text/event-stream", "User-Agent": USER_AGENT },
     body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: tool, arguments: args } }),
     signal: AbortSignal.timeout(12000),
     cache: "no-store",
@@ -25,3 +27,5 @@ export async function chiamaCruscottoItalia(tool: string, args: Record<string, u
 
 /** Solo le risposte riuscite vanno in cache: un guasto della fonte non deve durare un giorno. */
 export const CACHE_OK = { "Cache-Control": "public, s-maxage=86400, stale-while-revalidate=604800" };
+/** KPI arrivati ma anni mancanti: si riprova presto. */
+export const CACHE_BREVE = { "Cache-Control": "public, s-maxage=600" };

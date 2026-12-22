@@ -94,7 +94,10 @@
           "superficie_kmq": 33.276,
           "consumo_suolo_pct": 13.13,
           "raccolta_differenziata_pct": 47.85,
-          "rifiuti_kg_per_abitante": 1380
+          "rifiuti_kg_per_abitante": 1380,
+          "anno_suolo": 2024,
+          "anno_differenziata": 2024,
+          "anno_rifiuti": 2024
         },
         "aria_ispra": {
           "ha_stazione": false,
@@ -162,7 +165,8 @@
           "n_parafarmacie": 1,
           "n_ospedali": null,
           "posti_letto_ospedalieri": null,
-          "farmacie_per_1000_ab": 0.32
+          "farmacie_per_1000_ab": 0.32,
+          "data_farmacie": "22/12/2026"
         },
         "pendolarismo": {
           "anno": 2021,
@@ -297,7 +301,10 @@
           "superficie_kmq": 83.276,
           "consumo_suolo_pct": 9.1,
           "raccolta_differenziata_pct": 74.08,
-          "rifiuti_kg_per_abitante": 500
+          "rifiuti_kg_per_abitante": 500,
+          "anno_suolo": 2024,
+          "anno_differenziata": 2024,
+          "anno_rifiuti": 2024
         },
         "aria_ispra": {
           "ha_stazione": false,
@@ -365,7 +372,8 @@
           "n_parafarmacie": 1,
           "n_ospedali": null,
           "posti_letto_ospedalieri": null,
-          "farmacie_per_1000_ab": 0.33
+          "farmacie_per_1000_ab": 0.33,
+          "data_farmacie": "22/12/2026"
         },
         "pendolarismo": {
           "anno": 2021,
@@ -423,11 +431,14 @@
         "demografia": {
           "popolazione": 8639,
           "eta_media": 48.6,
-          "indice_vecchiaia": 263.6
+          "indice_vecchiaia": 263.6,
+          "riferimento": "1 gennaio 2026 (stima)"
         },
         "ambiente": {
           "raccolta_differenziata_pct": 41.35,
-          "rifiuti_kg_per_abitante": 1030
+          "rifiuti_kg_per_abitante": 1030,
+          "anno_differenziata": 2024,
+          "anno_rifiuti": 2024
         }
       }
     }

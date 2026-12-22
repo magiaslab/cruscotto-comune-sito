@@ -1,4 +1,5 @@
-import { CACHE_OK, chiamaCruscottoItalia } from "@/lib/scuola-mcp";
+import { aggiungiAnni } from "@/lib/scuola-anni";
+import { CACHE_BREVE, CACHE_OK, chiamaCruscottoItalia } from "@/lib/scuola-mcp";
 import { copiaLocale } from "@/lib/scuola-kit";
 
 export async function GET(req: Request) {
@@ -8,9 +9,10 @@ export async function GET(req: Request) {
     const kpi = await chiamaCruscottoItalia("comune_kpi", { istat_code: istat });
     const a = kpi.anagrafica as { istat?: string; nome?: string } | undefined;
     if (a?.istat !== istat || !a.nome) throw new Error("Comune diverso da quello chiesto");
+    const completi = await aggiungiAnni(kpi, istat);
     return Response.json(
       { ok: true, comune: { istat, nome: a.nome, scaricatoIl: new Date().toISOString().slice(0, 10), kpi } },
-      { headers: CACHE_OK },
+      { headers: completi ? CACHE_OK : CACHE_BREVE },
     );
   } catch {
     const copia = copiaLocale(istat);

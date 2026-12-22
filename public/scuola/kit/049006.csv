@@ -6,5 +6,8 @@ anagrafica;regione;Toscana
 demografia;popolazione;8639
 demografia;eta_media;48,6
 demografia;indice_vecchiaia;263,6
+demografia;riferimento;1 gennaio 2026 (stima)
 ambiente;raccolta_differenziata_pct;41,35
 ambiente;rifiuti_kg_per_abitante;1030
+ambiente;anno_differenziata;2024
+ambiente;anno_rifiuti;2024

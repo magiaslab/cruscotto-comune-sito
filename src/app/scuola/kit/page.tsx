@@ -2,6 +2,7 @@ import { ScuolaChrome } from "@/components/scuola/ScuolaChrome";
 import { scuolaPageMetadata } from "@/lib/scuola";
 import Link from "next/link";
 import { KitComuni } from "@/components/scuola/KitComuni";
+import { API_REST } from "@/lib/scuola-anni";
 import { COMUNI_KIT } from "@/lib/scuola-kit";
 
 export const metadata = scuolaPageMetadata({
@@ -22,9 +23,16 @@ export default function Page() {
       <h2 className="guide-h2 no-print">Come leggerlo</h2>
       <ul className="no-print list-disc pl-5">
         <li>«Manca» non vuol dire zero. È materiale per la lezione 4.</li>
-        <li>«Non indicato» vuol dire che la fonte intermedia non riporta l&apos;anno: si cerca da chi produce il dato.</li>
+        <li>Se in una riga compare «non indicato», l&apos;anno non è arrivato dalla fonte: si cerca da chi produce il dato.</li>
         <li>I tre comuni pronti sono vicini fra loro ma non uguali. Decidere se sono confrontabili fa parte del lavoro.</li>
       </ul>
+      <h2 className="guide-h2 no-print">Un dato aperto da vicino</h2>
+      <p className="no-print">
+        Questi numeri arrivano dai file di Cruscotto Italia, che chiunque può aprire. Ne basta uno per vedere come è fatto
+        un dato aperto: <a href={`${API_REST}/demografia/049018.json`} rel="noopener noreferrer">popolazione di San Vincenzo in JSON</a>.
+        Le voci che iniziano con il trattino basso dicono chi ha prodotto il dato e a quando si riferisce. Licenza,
+        elenco dei file e limiti d&apos;uso sono nella <a href="https://cruscotto-italia.dati.gov.it/api.html" rel="noopener noreferrer">pagina delle API</a>.
+      </p>
       <h2 className="guide-h2 no-print">Tutti gli indicatori</h2>
       <ul className="no-print list-disc pl-5">
         {COMUNI_KIT.map((c) => (
