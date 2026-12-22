@@ -9,6 +9,14 @@ export type NovitaVoce = {
 /** Cronologia pubblica del template e del minisito. La più recente sta in cima. */
 export const NOVITA: NovitaVoce[] = [
   {
+    data: "2026-12-22",
+    titolo: "Scuola: pagine per docenti e studenti",
+    testo:
+      "Ogni lezione ha due moduli da 55 minuti, slide, ruoli e soluzioni. Gli studenti hanno una pagina con la consegna in tre passi e una scheda base o avanzata da compilare. Nuovi: kit dati, configuratore, percorso «5 numeri» per le medie, pacchetto docente in Word. Corretti due indicatori della lezione 3.",
+    href: "/scuola/docenti",
+    hrefLabel: "Apri la pagina docenti",
+  },
+  {
     data: "2026-08-27",
     titolo: "San Vincenzo 0.3.0: abitanti equivalenti e nuove fonti",
     testo:

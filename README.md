@@ -41,3 +41,12 @@ Apex in redirect verso `www`.
 ## Pagine
 
 `/`, `/progetto`, `/comuni`, `/riusa`, `/scuola`, `/guida`, `/kit-ente`, `/novita`, `/sezioni`, `/fonti`, `/menzioni`, `/suggerisci`, `/sostieni` (alias `/supporto`). `/partecipa` reindirizza a `/suggerisci`.
+
+## Sezione Scuola: manutenzione
+
+- `npm run scuola:kit` aggiorna le copie dei dati in `src/data/scuola/kit.json` e i CSV in `public/scuola/kit/`.
+  Se una fonte non risponde, tiene la copia precedente. Dopo l'aggiornamento controlla i numeri citati in
+  `src/lib/scuola-didattica.ts` (slide e soluzioni).
+- `npm run scuola:documenti` rigenera PDF, Word e QR in `public/scuola/` (requisiti in testa a `scripts/scuola-documenti.py`).
+- `src/data/scuola/comune.example.json` è una copia di `config/comune.example.json` del template: va riallineata
+  quando il template cambia.

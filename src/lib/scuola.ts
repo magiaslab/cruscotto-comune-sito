@@ -105,6 +105,8 @@ export type Materiale = {
   tipo: MaterialeTipo;
   formati: string[];
   url: string;
+  /** Sorgente modificabile su GitHub. */
+  sorgente?: string;
   ultimaVerifica: string;
   licenza: string;
   notaLink: string;
@@ -222,7 +224,7 @@ export const BINARI: Binario[] = [
     destinatari: [
       "Secondaria di secondo grado",
       "Classi che hanno già lavorato sui dati (per esempio ASOC) e vogliono il prodotto",
-      "PCTO con committente reale",
+      "Formazione scuola-lavoro (ex PCTO) con committente reale",
     ],
     prerequisiti: [
       "Account GitHub e Vercel intestati al docente o alla scuola",
@@ -237,7 +239,7 @@ export const BINARI: Binario[] = [
     intro:
       "Quattro lezioni da due ore. Al termine la classe ha un cruscotto di dati aperti del proprio comune, pubblicato, verificato e presentato. Non si scrive codice: si crea una copia del template sul GitHub del docente (un fork), si compila il file del comune e si controlla che i numeri siano quelli giusti. GitHub e Vercel restano intestati al docente o alla scuola.",
     avvertenzaAccount:
-      "I termini di servizio di GitHub richiedono almeno 13 anni e quelli di Vercel almeno 16, quindi in una classe del biennio una parte degli studenti non ha l'età per aprire un account Vercel. Nel binario B l'account è del docente o della scuola e gli studenti lavorano come collaboratori del repository. Non far creare account personali agli studenti: non serve, e sposta su di loro una responsabilità che non è la loro.",
+      "I termini di servizio di GitHub richiedono almeno 13 anni e quelli di Vercel almeno 16, quindi in una classe del biennio una parte degli studenti non ha l'età per aprire un account Vercel. Nel binario B l'account è del docente o della scuola e gli studenti preparano testi, valori e controlli, che il docente carica dal proprio account. Non far creare account personali agli studenti: non serve, e sposta su di loro una responsabilità che non è la loro.",
   },
 ];
 
@@ -277,7 +279,7 @@ export const FORMATI_ORARIO: FormatoOrario[] = [
       "Prodotto pubblico e un'interlocuzione reale con l'amministrazione",
   },
   {
-    nome: "PCTO",
+    nome: "Formazione scuola-lavoro (ex PCTO)",
     ore: "30–60",
     contenuto:
       "Completo + manutenzione, nuove fonti locali, documentazione, passaggio di consegne alla classe successiva",
@@ -291,63 +293,101 @@ export const MATERIALI: Materiale[] = [
     id: "guida-docente",
     titolo: "Guida docente",
     tipo: "guida",
-    formati: ["Markdown"],
-    url: `${KIT_BLOB}/00-guida-docente.md`,
-    ultimaVerifica: "2026-08-01",
+    formati: ["PDF", "Markdown"],
+    url: "/scuola/documenti/00-guida-docente.pdf",
+    sorgente: `${KIT_BLOB}/00-guida-docente.md`,
+    ultimaVerifica: "2026-12-22",
     licenza: "CC BY-SA 4.0",
-    notaLink: "Markdown su GitHub (00-guida-docente.md)",
+    notaLink: "PDF",
   },
   {
     id: "binario-a",
     titolo: "Binario A — lezioni 1–4 e schede studente",
     tipo: "scheda",
-    formati: ["Markdown"],
-    url: `${KIT_BLOB}/01-binario-a-lezioni.md`,
-    ultimaVerifica: "2026-08-01",
+    formati: ["PDF", "Markdown"],
+    url: "/scuola/documenti/01-binario-a-lezioni.pdf",
+    sorgente: `${KIT_BLOB}/01-binario-a-lezioni.md`,
+    ultimaVerifica: "2026-12-22",
     licenza: "CC BY-SA 4.0",
-    notaLink: "Markdown su GitHub (01-binario-a-lezioni.md)",
+    notaLink: "PDF",
     binario: "leggere",
   },
   {
     id: "binario-b",
     titolo: "Binario B — lezioni 5–8 e schede studente",
     tipo: "scheda",
-    formati: ["Markdown"],
-    url: `${KIT_BLOB}/02-binario-b-lezioni.md`,
-    ultimaVerifica: "2026-08-01",
+    formati: ["PDF", "Markdown"],
+    url: "/scuola/documenti/02-binario-b-lezioni.pdf",
+    sorgente: `${KIT_BLOB}/02-binario-b-lezioni.md`,
+    ultimaVerifica: "2026-12-22",
     licenza: "CC BY-SA 4.0",
-    notaLink: "Markdown su GitHub (02-binario-b-lezioni.md)",
+    notaLink: "PDF",
     binario: "costruire",
   },
   {
     id: "rubrica",
     titolo: "Rubrica di valutazione",
     tipo: "rubrica",
-    formati: ["Markdown"],
-    url: `${KIT_BLOB}/03-rubrica-valutazione.md`,
-    ultimaVerifica: "2026-08-01",
+    formati: ["PDF", "Markdown"],
+    url: "/scuola/documenti/03-rubrica-valutazione.pdf",
+    sorgente: `${KIT_BLOB}/03-rubrica-valutazione.md`,
+    ultimaVerifica: "2026-12-22",
     licenza: "CC BY-SA 4.0",
-    notaLink: "Markdown su GitHub (03-rubrica-valutazione.md)",
+    notaLink: "PDF",
   },
   {
     id: "glossario",
     titolo: "Glossario",
     tipo: "guida",
-    formati: ["Markdown"],
-    url: `${KIT_BLOB}/04-glossario.md`,
-    ultimaVerifica: "2026-08-01",
+    formati: ["PDF", "Markdown"],
+    url: "/scuola/documenti/04-glossario.pdf",
+    sorgente: `${KIT_BLOB}/04-glossario.md`,
+    ultimaVerifica: "2026-12-22",
     licenza: "CC BY-SA 4.0",
-    notaLink: "Markdown su GitHub (04-glossario.md)",
+    notaLink: "PDF",
   },
   {
     id: "modelli-kit",
     titolo: "Modelli, checklist e kit dati offline",
     tipo: "modello",
-    formati: ["Markdown"],
-    url: `${KIT_BLOB}/05-modelli-e-kit.md`,
-    ultimaVerifica: "2026-08-01",
+    formati: ["PDF", "Markdown"],
+    url: "/scuola/documenti/05-modelli-e-kit.pdf",
+    sorgente: `${KIT_BLOB}/05-modelli-e-kit.md`,
+    ultimaVerifica: "2026-12-22",
     licenza: "CC BY-SA 4.0",
-    notaLink: "Markdown su GitHub (05-modelli-e-kit.md)",
+    notaLink: "PDF",
+  },
+  {
+    id: "copioni-video",
+    titolo: "Copioni per i video di fork, deploy e configurazione",
+    tipo: "modello",
+    formati: ["PDF", "Markdown"],
+    url: "/scuola/documenti/06-copioni-video.pdf",
+    sorgente: `${KIT_BLOB}/06-copioni-video.md`,
+    ultimaVerifica: "2026-12-22",
+    licenza: "CC BY-SA 4.0",
+    notaLink: "PDF",
+    binario: "costruire",
+  },
+  {
+    id: "schede-word",
+    titolo: "Schede studente, base e avanzate",
+    tipo: "scheda",
+    formati: ["Word"],
+    url: "/scuola/documenti/schede-studente.docx",
+    ultimaVerifica: "2026-12-22",
+    licenza: "CC BY-SA 4.0",
+    notaLink: "Word, da caricare anche in Google Classroom",
+  },
+  {
+    id: "pacchetto-word",
+    titolo: "Pacchetto docente: PTOF, registro, famiglie, accesso civico",
+    tipo: "modello",
+    formati: ["Word"],
+    url: "/scuola/documenti/pacchetto-docente.docx",
+    ultimaVerifica: "2026-12-22",
+    licenza: "CC BY-SA 4.0",
+    notaLink: "Word",
   },
 ];
 
@@ -356,19 +396,25 @@ export const FAQ: Faq[] = [
     id: "account-minorenni",
     domanda: "Gli studenti devono aprire un account GitHub o Vercel?",
     risposta:
-      "No. I termini di servizio di GitHub richiedono almeno 13 anni; quelli di Vercel almeno 16. In una classe del biennio una parte degli studenti non ha l'età per aprire un account Vercel. Nel binario B l'account è del docente o della scuola e gli studenti lavorano come collaboratori del repository. Non far creare account personali agli studenti: non serve, e sposta su di loro una responsabilità che non è la loro. Il binario A non richiede nessun account.",
+      "No. I termini di servizio di GitHub richiedono almeno 13 anni; quelli di Vercel almeno 16. In una classe del biennio una parte degli studenti non ha l'età per aprire un account Vercel. Nel binario B l'account è del docente o della scuola e gli studenti preparano testi, valori e controlli, che il docente carica dal proprio account. Non far creare account personali agli studenti: non serve, e sposta su di loro una responsabilità che non è la loro. Il binario A non richiede nessun account.",
   },
   {
     id: "rete",
     domanda: "Che succede se il wifi della scuola non regge?",
     risposta:
-      "Non fidarti del wifi della scuola e non fidarti delle API in diretta. Il kit dati offline esiste per questo: si scarica tutto il giorno prima e la lezione del binario A funziona anche se la connessione cade. Per il binario B, verifica con il referente IT almeno una settimana prima che github.com e vercel.com non siano bloccati dal filtro della scuola: è la causa numero uno di lezioni saltate.",
+      "Non fidarti del wifi della scuola e non fidarti delle API in diretta. Il kit dati è già pronto per San Vincenzo, Campiglia Marittima e Castagneto Carducci e si genera per gli altri comuni: si scarica il giorno prima e la lezione del binario A funziona anche se la connessione cade. Per il binario B, verifica con il referente IT almeno una settimana prima che github.com e vercel.com non siano bloccati dal filtro della scuola: è la causa numero uno di lezioni saltate.",
   },
   {
     id: "costi",
     domanda: "Quanto costa?",
     risposta:
       "Zero. GitHub, Vercel nel piano gratuito e tutte le fonti del nucleo nazionale sono gratuiti. Nessuna attività del percorso richiede servizi a pagamento. Se una guida ti chiede una carta di credito, sei fuori percorso.",
+  },
+  {
+    id: "vercel-ia",
+    domanda: "I contenuti pubblicati su Vercel finiscono nell'addestramento di modelli di IA?",
+    risposta:
+      "Con il piano gratuito può succedere: i termini di servizio lo prevedono, ma si può disattivare nelle impostazioni del team. Fallo prima della lezione 5. In ogni caso nel cruscotto non vanno mai dati di studenti.",
   },
   {
     id: "supporto",
@@ -414,17 +460,11 @@ export const SCUOLA_LANDING = {
   payoff:
     "Un percorso sui dati aperti che può finire con un cruscotto vero, online, per il comune della scuola.",
   intro:
-    "Otto lezioni da due ore, in due binari. Il primo si fa con un browser e un foglio di calcolo; il secondo pubblica un cruscotto, con gli account del docente. Si può fare in 4, 8, 16 ore, o in un PCTO. Non serve saper programmare: il cruscotto si personalizza compilando un file. L'ho messo a punto partendo da Cruscotto Comune e da San Vincenzo, il primo che ho fatto.",
+    "Otto lezioni da due ore, in due binari. Il primo si fa con un browser e un foglio di calcolo; il secondo pubblica un cruscotto, con gli account del docente. Si può fare in 4, 8, 16 ore, o in un percorso di formazione scuola-lavoro (ex PCTO). Non serve saper programmare: il cruscotto si personalizza compilando un file. L'ho messo a punto partendo da Cruscotto Comune e da San Vincenzo, il primo che ho fatto.",
   cta: [
-    {
-      href: "/scuola/leggere-i-dati",
-      label: "Binario A — Leggere i dati",
-    },
-    {
-      href: "/scuola/costruire-il-cruscotto",
-      label: "Binario B — Costruire il cruscotto",
-    },
-    { href: "/scuola/materiali", label: "Materiali" },
+    { href: "/scuola/docenti", label: "Sono un docente" },
+    { href: "/scuola/studenti", label: "Sono uno studente" },
+    { href: "/scuola/cinque-numeri", label: "Per le medie: 5 numeri" },
   ],
   portaACasa: [
     {
@@ -459,7 +499,7 @@ export const SCUOLA_LANDING = {
         "Le nuove Linee guida (DM 183 del 7 settembre 2024, che attuano la L. 92/2019) organizzano l'insegnamento su tre nuclei: Costituzione, sviluppo economico e sostenibilità, cittadinanza digitale. Il percorso lavora su tutti e tre: le lezioni 1–3 sulla cittadinanza digitale, la 4 sulla Costituzione (trasparenza e diritto di accesso), la 3 e la 8 sullo sviluppo sostenibile attraverso gli indicatori ambientali del cruscotto.",
     },
     {
-      titolo: "PCTO",
+      titolo: "Formazione scuola-lavoro (ex PCTO)",
       testo:
         "Committente reale, prodotto verificabile, competenze documentabili. Il binario B più la manutenzione del cruscotto copre agevolmente 30 ore.",
     },
@@ -469,9 +509,9 @@ export const SCUOLA_LANDING = {
         "Informatica (versionamento, deploy, formati), matematica e statistica (indicatori, denominatori, mediane, serie storiche), italiano (testo argomentativo su dati, presentazione), storia e geografia (lettura del territorio), diritto ed economia (trasparenza, bilanci comunali), arte e immagine (visualizzazione), scienze (ambiente, consumo di suolo, rifiuti).",
     },
     {
-      titolo: "DigComp 2.2",
+      titolo: "DigComp",
       testo:
-        "Area 1 (alfabetizzazione su dati e informazioni: navigare, valutare, gestire), area 3 (creazione di contenuti digitali), area 5 (risolvere problemi).",
+        "Aree 1, 3 e 5: informazioni e dati, creazione di contenuti, soluzione di problemi. La struttura in cinque aree è la stessa nella versione 2.2 e nella 3.0, pubblicata a novembre 2025.",
     },
     {
       titolo: 'Rapporto con "A Scuola di OpenCoesione"',
@@ -483,7 +523,7 @@ export const SCUOLA_LANDING = {
     {
       titolo: "Account e minorenni",
       testo:
-        "I termini di servizio di GitHub richiedono almeno 13 anni; quelli di Vercel almeno 16. In una classe del biennio una parte degli studenti non ha l'età per aprire un account Vercel. Nel binario B, quindi, l'account è del docente o della scuola e gli studenti lavorano come collaboratori del repository. Non far creare account personali agli studenti: non serve, e sposta su di loro una responsabilità che non è la loro.",
+        "I termini di servizio di GitHub richiedono almeno 13 anni; quelli di Vercel almeno 16. In una classe del biennio una parte degli studenti non ha l'età per aprire un account Vercel. Nel binario B, quindi, l'account è del docente o della scuola e gli studenti preparano testi, valori e controlli, che il docente carica dal proprio account. Non far creare account personali agli studenti: non serve, e sposta su di loro una responsabilità che non è la loro.",
     },
     {
       titolo: "Rete",
@@ -518,6 +558,11 @@ export const KIT_OFFLINE = {
     "In aula la rete cade, i portali istituzionali vanno in manutenzione e le API rispondono con un errore proprio mentre venticinque persone guardano lo schermo. Il kit si prepara il giorno prima e rende ogni lezione del binario A indipendente dalla connessione.",
   contenuti: [
     {
+      contenuto: "Tabella con 15 indicatori per tre comuni, in CSV e in stampa",
+      lezioni: "1, 2, 3",
+      come: "Già pronta nella pagina Kit dati",
+    },
+    {
       contenuto: "Schermate del cruscotto del proprio comune (o di San Vincenzo)",
       lezioni: "1, 3",
       come: "Stampa in PDF dal browser, pagina intera",
@@ -531,11 +576,6 @@ export const KIT_OFFLINE = {
       contenuto: "3–5 dataset del proprio comune in CSV",
       lezioni: "1, 2",
       come: "Scaricati da dati.gov.it, ISTAT, ISPRA",
-    },
-    {
-      contenuto: "Tabella dei 5 indicatori per i 3 comuni del confronto",
-      lezioni: "3",
-      come: "Preparata dal docente in un foglio di calcolo",
     },
     {
       contenuto: "Risposta di /api/kpi salvata come file di testo",
@@ -627,13 +667,14 @@ export function classiPubblicate(): boolean {
 export function scuolaNavItems(): { href: string; label: string }[] {
   const items = [
     { href: "/scuola", label: "Panoramica" },
+    { href: "/scuola/docenti", label: "Docenti" },
+    { href: "/scuola/studenti", label: "Studenti" },
+    { href: "/scuola/cinque-numeri", label: "5 numeri" },
     { href: "/scuola/leggere-i-dati", label: "Leggere i dati" },
     { href: "/scuola/costruire-il-cruscotto", label: "Costruire" },
+    { href: "/scuola/kit", label: "Kit dati" },
     { href: "/scuola/materiali", label: "Materiali" },
     { href: "/scuola/faq", label: "FAQ" },
-    { href: "/scuola/strumenti", label: "Strumenti" },
-    { href: "/scuola/glossario", label: "Glossario" },
-    { href: "/scuola/fonti", label: "Fonti in classe" },
   ];
   if (classiPubblicate()) {
     items.push({ href: "/scuola/classi", label: "Classi" });
@@ -660,8 +701,19 @@ export function scuolaSitemapPaths(): SitemapVoce[] {
     { path: "/scuola/glossario", priority: 0.5, changeFrequency: "monthly" },
     { path: "/scuola/fonti", priority: 0.5, changeFrequency: "monthly" },
   ];
+  for (const p of [
+    "docenti", "studenti", "cinque-numeri", "kit", "configuratore",
+    "data-report", "rubrica", "missioni", "pacchetto-docente",
+  ]) {
+    voci.push({ path: `/scuola/${p}`, priority: 0.55, changeFrequency: "monthly" });
+  }
   if (LEZIONI_PAGINE_ATTIVE) {
     for (const l of LEZIONI) {
+      voci.push({
+        path: `/scuola/studenti/${l.numero}`,
+        priority: 0.5,
+        changeFrequency: "monthly",
+      });
       voci.push({
         path: `/scuola/lezioni/${l.slug}`,
         priority: 0.55,

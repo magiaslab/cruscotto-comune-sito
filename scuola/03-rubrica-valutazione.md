@@ -108,10 +108,10 @@ dove il percorso arriva. Quattro livelli: **iniziale · base · intermedio · av
 |---|---|---|---|
 | 1. Comprensione del dato | 30% | 20% | 20% |
 | 2. Verifica e senso critico | 30% | 25% | 25% |
-| 3. Strumenti digitali | 15% | 30% | 20% |
-| 4. Collaborazione e responsabilità | 15% | 25% | 15% |
+| 3. Strumenti digitali | 15% | 25% | 20% |
+| 4. Collaborazione e responsabilità | 15% | 15% | 15% |
 | 5. Cittadinanza attiva | 10% | — | 10% |
-| 6. Comunicazione pubblica | — | — | 10% |
+| 6. Comunicazione pubblica | — | 15% | 10% |
 
 Se il percorso vale per l'educazione civica, le dimensioni 4 e 5 sono quelle da riportare nel
 giudizio: sono le uniche che corrispondono direttamente ai nuclei delle Linee guida.

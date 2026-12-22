@@ -8,8 +8,8 @@ numeri siano giusti.
 
 > **Vincolo da leggere prima di tutto.** I termini di servizio di GitHub richiedono almeno **13
 > anni**, quelli di Vercel almeno **16**: in una classe del biennio una parte degli studenti non ha
-> l'età per l'account Vercel. **Gli account sono del docente o della scuola**, gli studenti lavorano
-> come collaboratori del repository. Non far creare account personali agli studenti.
+> l'età per l'account Vercel. **Gli account sono del docente o della scuola**, gli studenti preparano
+> testi, valori e controlli, che il docente carica dal proprio account. Non far creare account personali agli studenti.
 
 Ogni lezione ha la **guida per il docente** e la **scheda studente**. Licenza CC BY-SA 4.0.
 
@@ -41,6 +41,7 @@ fondo, poi cancella tutto e rifallo in classe.
 
 - [ ] Account GitHub attivo (docente o scuola)
 - [ ] Account Vercel attivo, collegato a GitHub
+- [ ] Uso dei contenuti per l'addestramento di IA disattivato nelle impostazioni del team Vercel
 - [ ] Fork e deploy provati almeno una volta
 - [ ] `github.com` e `vercel.com` sbloccati dal filtro di rete della scuola *(chiedilo al referente
       IT con una settimana di anticipo: è la causa numero uno di lezioni saltate)*
@@ -70,7 +71,7 @@ configurazione, non il codice — è il concetto centrale delle lezioni 5 e 6.
 - **Template**: il repository di Cruscotto Comune non è il cruscotto di San Vincenzo svuotato. È un
   progetto pensato per essere riusato: nasce senza dati di nessun comune.
 
-**Attività 1 — 30 minuti — Il fork.**
+**Attività 1 — 25 minuti — Il fork.**
 Dal profilo GitHub del docente, proiettato: fork di `github.com/magiaslab/cruscotto-comune`.
 Mentre si fa, chiedi a voce cosa vedono: il numero di fork, la licenza, l'ultimo commit, il file
 README. Sono tutte informazioni che nella lezione 1 avrebbero chiamato "metadati".
@@ -80,7 +81,7 @@ Import del repository su Vercel, deploy. Nessuna variabile d'ambiente obbligator
 arrivano dall'MCP pubblico di AgID. Mentre la build gira (qualche minuto), fai compilare la prima
 parte della scheda studente: che cosa sta succedendo in questo momento?
 
-**Attività 3 — 20 minuti — Lo smoke test.**
+**Attività 3 — 15 minuti — Lo smoke test.**
 Apri `https://NOME-PROGETTO.vercel.app/api/kpi` e guarda la risposta. È testo, non un sito: è il
 modo in cui il programma parla con altri programmi. Poi apri il sito vero.
 
@@ -103,6 +104,8 @@ lezione 7).
   referente IT; se succede lo stesso, usa la registrazione di riserva e sposta il fork a casa.
 - **Build fallita.** Leggi il log insieme alla classe invece di nasconderlo: è un ottimo momento
   didattico. Le cause più comuni sono il nome del progetto già usato e limiti dell'account gratuito.
+- **Build fallita per tempo scaduto.** Durante la build il template chiede i dati alle fonti: se una è
+  ferma, può bloccarsi. Riprova con Redeploy più tardi e intanto lavora sul cruscotto di San Vincenzo.
 - **Il deploy ci mette più del previsto.** Ecco perché la scheda studente ha una parte da compilare
   durante l'attesa.
 - **Uno studente chiede se può farlo dal suo account.** Rispondi di no, e spiega perché: i termini
@@ -116,7 +119,7 @@ Scrivere cinque righe: che cosa vuol dire che un sito è "online"? Dove si trova
 ## Collegamenti
 
 Informatica · educazione civica (cittadinanza digitale, responsabilità di ciò che si pubblica) ·
-DigComp 2.2 area 3.1 e 5.
+DigComp area 3.1 e 5.
 
 ---
 
@@ -238,7 +241,8 @@ Farlo su carta prima serve a due cose: si divide il lavoro e non si rompe il JSO
 
 **Attività 2 — 35 minuti — La configurazione vera.**
 Si mettono insieme i pezzi in `config/comune.json` (copiato da `config/comune.example.json`).
-Si valida il file con un validatore JSON prima di salvarlo. Commit. Vercel ricostruisce da solo.
+Strada semplice: il configuratore (`/scuola/configuratore`) produce il file già valido. Strada
+avanzata: si scrive a mano e si valida. Il docente carica il file, Vercel ricostruisce da solo.
 
 **Attività 3 — 20 minuti — Gli interruttori.**
 Guardate insieme la lista `features` e decidete quali spegnere:
@@ -279,7 +283,7 @@ di configurazione.
 ## Collegamenti
 
 Informatica (formati dati, versionamento) · geografia (coordinate, confini) · educazione civica
-(attribuzione, licenze) · DigComp 2.2 area 3.1, 3.3.
+(attribuzione, licenze) · DigComp area 3.1, 3.3.
 
 ---
 
@@ -437,7 +441,7 @@ comportamento atteso, comportamento osservato, passi per riprodurlo, fonte.
 ## Collegamenti
 
 Informatica · statistica · educazione civica (responsabilità, accessibilità come diritto) ·
-italiano (scrittura tecnica) · DigComp 2.2 area 1.2, 2.4, 5.
+italiano (scrittura tecnica) · DigComp area 1.2, 2.4, 5.
 
 ---
 
@@ -579,7 +583,7 @@ sito della scuola. E si manda l'indirizzo del cruscotto per la vetrina delle cla
 ## Collegamenti
 
 Italiano (testo argomentativo, esposizione) · arte e immagine · educazione civica ·
-matematica e statistica · DigComp 2.2 area 2.1, 3.1.
+matematica e statistica · DigComp area 2.1, 3.1.
 
 ---
 

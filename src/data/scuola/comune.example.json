@@ -1,0 +1,172 @@
+{
+  "$schema_comment": "Template per UN COMUNE italiano. Copia come config/comune.json. I crediti al progetto originale restano in src/lib/project-origin.ts — non modificarli. Indica te stesso in fork.*. site.mode=dashboard rende la dashboard la homepage.",
+  "istat_code": "000000",
+  "nome": "NomeComune",
+  "nome_aliases": ["nomecomune"],
+  "provincia": "XX",
+  "regione": "NomeRegione",
+  "miur_codice_catastale": "XXXX",
+  "farmacie_di_turno_cod": "00000",
+  "residenti_fallback": 0,
+  "geo": {
+    "map_center": [41.9, 12.5],
+    "meteo": [41.9, 12.5],
+    "map_default_zoom": 13,
+    "bbox": null,
+    "bbox_radius_km": 8,
+    "terrain_sea_side": "none"
+  },
+  "ferrovie": {
+    "stazione_viaggiatreno": "",
+    "stazione_nome": "",
+    "nota": "Codice FS da https://www.viaggiatreno.it (autocompletaStazione). Vuoto + features.treni=false se non c’è stazione."
+  },
+  "allerte": {
+    "allertameteo_comune": "NomeComune",
+    "allertameteo_page_path": "",
+    "toscana_zona": "",
+    "toscana_zona_label": "",
+    "toscana_sample": [0, 0],
+    "nota": "allertameteo.app funziona a livello nazionale. allerte_toscana_sir solo in Toscana con zona+sample."
+  },
+  "urls": {
+    "comune": "https://www.comune.nomecomune.xx.it/",
+    "opendata": "",
+    "eventi_comune": "",
+    "eventi_calendario": "",
+    "eventi_calendario_kind": "link",
+    "biblioteca": "",
+    "biblioteca_opac": "",
+    "ciclabili_geojson": "",
+    "pedonali_geojson": "",
+    "dae_geojson": "/data/dae.geojson",
+    "stalli_disabili": "",
+    "ciclabili_geojson_local": "",
+    "pedonali_geojson_local": "",
+    "trasporti_gtfs_local": "",
+    "sit_api": ""
+  },
+  "brand": {
+    "stemma_path": "/stemma.svg",
+    "stemma_width": 400,
+    "stemma_height": 500,
+    "stemma_alt": "Stemma del Comune",
+    "stemma_attribution": "",
+    "stemma_license_url": "",
+    "stemma_source_url": "",
+    "site_url": "https://tuodominio.it",
+    "user_agent": "Cruscotto-NomeComune/1.0"
+  },
+  "regione_opendata": {
+    "portal_url": "https://www.dati.gov.it/",
+    "ckan_api": "",
+    "turismo_stats_url": "",
+    "gtfs_dataset_url": "",
+    "gtfs_ckan_id": "",
+    "eventi_ckan_id": "",
+    "allerta_url": "",
+    "cfr_url": "",
+    "arpat_base_url": "",
+    "dait_provincia_slug": "",
+    "stazioni_wfs": {
+      "base_url": "",
+      "layer_stazioni": [],
+      "layer_valori": [],
+      "srs": "EPSG:4326"
+    },
+    "geoportale_wms": [],
+    "pgra_arcgis": {
+      "base_url": "",
+      "cartelle": []
+    },
+    "nota": "Cerca il portale open data della tua Regione (spesso dati.<regione>.it / CKAN), GTFS TPL, turismo ISTAT, allerte PC. Catalogo nazionale: https://www.dati.gov.it/ — elenco portali: https://www.dati.gov.it/view-dataset?organization=regioni"
+  },
+  "features": {
+    "porto": false,
+    "balneazione": false,
+    "erosione_costiera": false,
+    "treni": false,
+    "gtfs_locale": false,
+    "ciclabili_pedonali": true,
+    "eventi_comune": true,
+    "eventi_regionali": false,
+    "turismo_flussi": true,
+    "allerte": true,
+    "allerte_toscana_sir": false,
+    "dae": true,
+    "dae_telegram": false,
+    "assistente_rag": false,
+    "biblioteca": false,
+    "arpat_aria": false,
+    "rifiuti_ispra": true,
+    "acqua_sii": false,
+    "finanza_dvns": true,
+    "chi_amministra": true,
+    "terremoti": true,
+    "ipa": true,
+    "demografia_mensile": true,
+    "incendi": false,
+    "alberi_monumentali": false,
+    "stazioni_regionali": false,
+    "rifiuti_agenzia_regionale": false,
+    "pericolosita_idraulica": false,
+    "snapshot_storico": false
+  },
+  "gestori": {
+    "acqua": {
+      "nome": "",
+      "url": "",
+      "etichette_map_url": "",
+      "fontanelle_map_url": "",
+      "composizione_url": "",
+      "geoserver_wfs": "",
+      "etichette_layer": "",
+      "fontanelle_layer": "",
+      "fontanelle_aq_layer": "",
+      "ait_opendata_url": "",
+      "nota": "WFS etichette/fontanelle è tipico di alcuni gestori. Fuori da quell’ambito: features.acqua_sii=false e lascia gli URL vuoti, oppure metti i link del tuo gestore SII."
+    },
+    "rifiuti": {
+      "nome": "",
+      "url": "",
+      "calendario_url": "",
+      "centri_url": "",
+      "centro_url": "",
+      "agenzia_regionale": {
+        "nome": "",
+        "pagina_indice": "",
+        "pattern_file": "\\.xlsx?"
+      },
+      "nota": "ISPRA (features.rifiuti_ispra) è nazionale via ISTAT. url = pagina comunale del gestore se pubblica le RD% in HTML. agenzia_regionale: pagina indice da cui si risolve il file, mai l’URL diretto."
+    }
+  },
+  "porto": {
+    "webcam_page": "",
+    "webcam_base": "",
+    "nota": "Solo se features.porto=true. Pagina HTML e base URL delle foto. Vuoto = pannello webcam spento."
+  },
+  "eventi_filtro_extra": [],
+  "comuni_confronto": [],
+  "comuni_lookup": {},
+  "site": {
+    "product_name": "Cruscotto Comune",
+    "tagline": "Dashboard open data comunale",
+    "mode": "dashboard",
+    "demo_url": "https://www.cruscottosanvincenzo.it",
+    "demo_label": "Cruscotto San Vincenzo",
+    "github_repo_url": ""
+  },
+  "sostieni": {
+    "buymeacoffee_slug": "",
+    "_comment": "Slug Buy Me a Coffee del maintainer del fork. Vuoto = pagina /sostieni e tab nascosti. Non copiare lo slug dell’autore del template."
+  },
+  "fork": {
+    "is_upstream": false,
+    "is_template": false,
+    "maintainer_name": "Tuo Nome",
+    "maintainer_email": "tuo@email.it",
+    "maintainer_url": "https://tuosito.it",
+    "github_repo_url": "https://github.com/TUO_USER/TUO-REPO",
+    "_comment": "NON modificare src/lib/project-origin.ts: lì restano i crediti di Alessandro Cipriani e del primo esemplare (San Vincenzo)."
+  }
+}

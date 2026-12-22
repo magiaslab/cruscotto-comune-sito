@@ -123,8 +123,8 @@ Il testo che dice che cosa si può fare con un'opera o un dato. Se non è dichia
 la risposta corretta non è "libera": è "non dichiarata", e il dato non è riusabile. → *Lezione 1*
 
 **Mediana**
-Il valore che sta esattamente a metà: metà dei casi sta sotto, metà sopra. Il cruscotto mostra il
-reddito mediano perché la media verrebbe spostata da pochi valori molto grandi. → *Lezione 3*
+Il valore che sta esattamente a metà: metà dei casi sta sotto, metà sopra. Attenzione: il
+cruscotto mostra il reddito medio, che pochi valori molto grandi possono spostare verso l'alto. → *Lezione 3*
 
 **Metadato**
 Un dato che descrive un altro dato: titolo, ente, periodo di riferimento, data di aggiornamento,

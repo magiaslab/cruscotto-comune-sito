@@ -1,0 +1,435 @@
+{
+  "comuni": [
+    {
+      "istat": "049018",
+      "nome": "San Vincenzo",
+      "sito": "https://www.cruscottosanvincenzo.it",
+      "posizione": "costa",
+      "scaricatoIl": "2026-12-22",
+      "kpi": {
+        "_generated_at": "2026-12-20T15:04:29+00:00",
+        "_etl_version": "0.3.0",
+        "_missing": [
+          "aria"
+        ],
+        "anagrafica": {
+          "istat": "049018",
+          "nome": "San Vincenzo",
+          "provincia_sigla": "LI",
+          "regione": "Toscana",
+          "codice_fiscale": "00235500493",
+          "codice_catastale": "I390"
+        },
+        "demografia": {
+          "popolazione": 6342,
+          "maschi": 2997,
+          "femmine": 3345,
+          "eta_media": 51.4,
+          "indice_vecchiaia": 356.1,
+          "indice_dipendenza": 73.7,
+          "riferimento": "1 gennaio 2026 (stima)",
+          "anno_dinamica": 2024,
+          "nati": 34,
+          "morti": 96,
+          "saldo_naturale": -62
+        },
+        "istruzione_profilo": {
+          "anno": 2024,
+          "pct_terziario": 20.7,
+          "pct_diploma_oltre": 67.7
+        },
+        "lavoro_profilo": {
+          "anno": 2024,
+          "tasso_occupazione": 73.2,
+          "tasso_disoccupazione": 6.2,
+          "tasso_attivita": 78
+        },
+        "redditi_mef": {
+          "anno_fiscale": 2024,
+          "n_contribuenti": 5154,
+          "reddito_medio_eur": 24497,
+          "imposta_netta_media_eur": 5049
+        },
+        "scuole_miur": {
+          "n_scuole": 3,
+          "anno_scolastico": "2026/27",
+          "_nota": "n_scuole conta i plessi, cioe' i punti di erogazione del servizio censiti nell'anagrafe MIUR, non le istituzioni scolastiche autonome: un istituto comprensivo compare con tutti i suoi plessi. Le sedi di dirigenza sono nella sezione scuole del dashboard completo.",
+          "scuole_per_1000_ab": 0.47
+        },
+        "contratti_anac": {
+          "n_aggiudicazioni": 63,
+          "importo_totale_eur": 1953447,
+          "importo_per_abitante_eur": 308.02,
+          "ultima_aggiudicazione": "2026-11-25"
+        },
+        "opere_bdap": {
+          "n_progetti": 40,
+          "importo_totale_eur": 7211332,
+          "importo_per_abitante_eur": 1137.08
+        },
+        "pnrr": {
+          "n_progetti": 14,
+          "n_concluso": 9,
+          "n_in_corso": 5,
+          "importo_assegnato_eur": 700391,
+          "importo_per_abitante_eur": 110.44
+        },
+        "siope": {
+          "anno": 2026,
+          "totale_uscite_eur": 17702735.81,
+          "uscite_per_abitante_eur": 2791.35,
+          "totale_incassi_eur": 18189833.36,
+          "incassi_per_abitante_eur": 2868.15,
+          "saldo_cassa_eur": 487097.55,
+          "mesi_disponibili": 12,
+          "parziale": false
+        },
+        "patrimonio_pa": {
+          "n_immobili": 369,
+          "n_fabbricati": 102,
+          "n_terreni": 267,
+          "superficie_totale_mq": 2520624.1
+        },
+        "ambiente": {
+          "superficie_kmq": 33.276,
+          "consumo_suolo_pct": 13.13,
+          "raccolta_differenziata_pct": 47.85,
+          "rifiuti_kg_per_abitante": 1380
+        },
+        "aria_ispra": {
+          "ha_stazione": false,
+          "anno": null,
+          "pm10_media": null,
+          "pm25_media": null,
+          "no2_media": null
+        },
+        "turismo": {
+          "anno": 2025,
+          "totale_strutture": 1137,
+          "totale_letti": 18980,
+          "indice_turisticita_per_100ab": 299.3
+        },
+        "veicoli_aci": {
+          "anno": 2024,
+          "totale_veicoli": 6518,
+          "autovetture": 4352,
+          "tasso_motorizzazione_per_1000_ab": 686.2,
+          "pct_inquinanti": 18.5
+        },
+        "banda_larga_agcom": {
+          "famiglie_residenti": 2769,
+          "copertura_ftth_pct": 82.5,
+          "copertura_ftth_20m_pct": 64.7,
+          "data_rilevazione": "30/09/2026"
+        },
+        "ricarica_ev_pun": {
+          "n_totale": 47,
+          "n_attivi": 44,
+          "pct_attivi": 93.6,
+          "potenza_totale_kw": 2253.7,
+          "punti_per_1000_ab": 6.94
+        },
+        "carburanti_mimit": {
+          "n_impianti": 7,
+          "n_pompe_bianche": 2,
+          "prezzo_medio_benzina_self": 1.861,
+          "prezzo_medio_gasolio_self": 2.133,
+          "impianti_per_1000_ab": 1.1
+        },
+        "civici_anncsu": {
+          "n_strade": 244,
+          "n_civici": 8389,
+          "pct_geo_ref": 100,
+          "snapshot_date": "2026-12-01"
+        },
+        "terzo_settore_runts": {
+          "n_enti_totali": 18,
+          "n_5x1000": 13,
+          "pct_5x1000": 72.2,
+          "enti_per_1000_ab": 2.84,
+          "snapshot_date": "2026-12-14"
+        },
+        "imprese_asia": {
+          "anno": 2023,
+          "ul_totali": 697,
+          "addetti_totali": 1975.39,
+          "addetti_per_ul": 2.83,
+          "ul_yoy_pct": -1.13,
+          "ul_per_1000_ab": 109.9
+        },
+        "sanita_mds": {
+          "n_farmacie": 2,
+          "n_parafarmacie": 1,
+          "n_ospedali": null,
+          "posti_letto_ospedalieri": null,
+          "farmacie_per_1000_ab": 0.32
+        },
+        "pendolarismo": {
+          "anno": 2021,
+          "uscenti_totali": 1034,
+          "entranti_totali": 988,
+          "saldo_netto": -46,
+          "auto_contenimento_pct": 48.3,
+          "n_destinazioni": 31,
+          "n_origini": 51
+        },
+        "beni_culturali_mic": {
+          "n_beni_immobili": 0,
+          "n_visitabili": 0,
+          "n_con_coordinate": 0,
+          "n_senza_coordinate": 0,
+          "pct_con_foto": 0,
+          "pct_con_descrizione": 0,
+          "beni_per_1000_ab": 0,
+          "snapshot_date": "2026-12-13"
+        },
+        "morfologia_cnr": {
+          "elev_min": -2,
+          "elev_max": 647,
+          "elev_mean": 69,
+          "slope_mean": 6.6,
+          "slope_gt15_pct": 13.2,
+          "aspect_dom": "O",
+          "solar_mean": 1999
+        },
+        "quotazioni_omi": {
+          "n_zone": 7,
+          "residenziale_min": 1550,
+          "residenziale_medio": 2516.7,
+          "residenziale_max": 3600,
+          "sup_mista": false,
+          "zona_piu_cara": "B1",
+          "zona_piu_cara_valore": 3600
+        }
+      }
+    },
+    {
+      "istat": "049002",
+      "nome": "Campiglia Marittima",
+      "sito": "https://www.cruscottocampigliamarittima.it",
+      "posizione": "costa e collina",
+      "scaricatoIl": "2026-12-22",
+      "kpi": {
+        "_generated_at": "2026-12-21T15:04:29+00:00",
+        "_etl_version": "0.3.0",
+        "_missing": [
+          "aria"
+        ],
+        "anagrafica": {
+          "istat": "049002",
+          "nome": "Campiglia Marittima",
+          "provincia_sigla": "LI",
+          "regione": "Toscana",
+          "codice_fiscale": "81000450494",
+          "codice_catastale": "B509"
+        },
+        "demografia": {
+          "popolazione": 12235,
+          "maschi": 5914,
+          "femmine": 6321,
+          "eta_media": 50.3,
+          "indice_vecchiaia": 330.5,
+          "indice_dipendenza": 65.5,
+          "riferimento": "1 gennaio 2026 (stima)",
+          "anno_dinamica": 2024,
+          "nati": 62,
+          "morti": 204,
+          "saldo_naturale": -142
+        },
+        "istruzione_profilo": {
+          "anno": 2024,
+          "pct_terziario": 16.5,
+          "pct_diploma_oltre": 63
+        },
+        "lavoro_profilo": {
+          "anno": 2024,
+          "tasso_occupazione": 75.4,
+          "tasso_disoccupazione": 5.3,
+          "tasso_attivita": 79.6
+        },
+        "redditi_mef": {
+          "anno_fiscale": 2024,
+          "n_contribuenti": 9860,
+          "reddito_medio_eur": 22696,
+          "imposta_netta_media_eur": 4459
+        },
+        "scuole_miur": {
+          "n_scuole": 7,
+          "anno_scolastico": "2026/27",
+          "_nota": "n_scuole conta i plessi, cioe' i punti di erogazione del servizio censiti nell'anagrafe MIUR, non le istituzioni scolastiche autonome: un istituto comprensivo compare con tutti i suoi plessi. Le sedi di dirigenza sono nella sezione scuole del dashboard completo.",
+          "scuole_per_1000_ab": 0.57
+        },
+        "contratti_anac": {
+          "n_aggiudicazioni": 97,
+          "importo_totale_eur": 6988579,
+          "importo_per_abitante_eur": 571.2,
+          "ultima_aggiudicazione": "2026-11-27"
+        },
+        "opere_bdap": {
+          "n_progetti": 11,
+          "importo_totale_eur": 3889057,
+          "importo_per_abitante_eur": 317.86
+        },
+        "pnrr": {
+          "n_progetti": 13,
+          "n_concluso": 6,
+          "n_in_corso": 7,
+          "importo_assegnato_eur": 503585,
+          "importo_per_abitante_eur": 41.16
+        },
+        "siope": {
+          "anno": 2026,
+          "totale_uscite_eur": 17603904.69,
+          "uscite_per_abitante_eur": 1438.82,
+          "totale_incassi_eur": 17231060.9,
+          "incassi_per_abitante_eur": 1408.34,
+          "saldo_cassa_eur": -372843.79,
+          "mesi_disponibili": 12,
+          "parziale": false
+        },
+        "patrimonio_pa": {
+          "n_immobili": 163,
+          "n_fabbricati": 119,
+          "n_terreni": 44,
+          "superficie_totale_mq": 2090881.2
+        },
+        "ambiente": {
+          "superficie_kmq": 83.276,
+          "consumo_suolo_pct": 9.1,
+          "raccolta_differenziata_pct": 74.08,
+          "rifiuti_kg_per_abitante": 500
+        },
+        "aria_ispra": {
+          "ha_stazione": false,
+          "anno": null,
+          "pm10_media": null,
+          "pm25_media": null,
+          "no2_media": null
+        },
+        "turismo": {
+          "anno": 2025,
+          "totale_strutture": 332,
+          "totale_letti": 3949,
+          "indice_turisticita_per_100ab": 32.3
+        },
+        "veicoli_aci": {
+          "anno": 2024,
+          "totale_veicoli": 13477,
+          "autovetture": 9104,
+          "tasso_motorizzazione_per_1000_ab": 744.1,
+          "pct_inquinanti": 22.3
+        },
+        "banda_larga_agcom": {
+          "famiglie_residenti": 5342,
+          "copertura_ftth_pct": 1.4,
+          "copertura_ftth_20m_pct": 0.8,
+          "data_rilevazione": "30/09/2026"
+        },
+        "ricarica_ev_pun": {
+          "n_totale": 21,
+          "n_attivi": 16,
+          "pct_attivi": 76.2,
+          "potenza_totale_kw": 618,
+          "punti_per_1000_ab": 1.31
+        },
+        "carburanti_mimit": {
+          "n_impianti": 10,
+          "n_pompe_bianche": 2,
+          "prezzo_medio_benzina_self": 1.91,
+          "prezzo_medio_gasolio_self": 2.153,
+          "impianti_per_1000_ab": 0.82
+        },
+        "civici_anncsu": {
+          "n_strade": 286,
+          "n_civici": 13016,
+          "pct_geo_ref": 100,
+          "snapshot_date": "2026-12-01"
+        },
+        "terzo_settore_runts": {
+          "n_enti_totali": 18,
+          "n_5x1000": 12,
+          "pct_5x1000": 66.7,
+          "enti_per_1000_ab": 1.47,
+          "snapshot_date": "2026-12-21"
+        },
+        "imprese_asia": {
+          "anno": 2023,
+          "ul_totali": 1119,
+          "addetti_totali": 3715.25,
+          "addetti_per_ul": 3.32,
+          "ul_yoy_pct": -0.71,
+          "ul_per_1000_ab": 91.46
+        },
+        "sanita_mds": {
+          "n_farmacie": 4,
+          "n_parafarmacie": 1,
+          "n_ospedali": null,
+          "posti_letto_ospedalieri": null,
+          "farmacie_per_1000_ab": 0.33
+        },
+        "pendolarismo": {
+          "anno": 2021,
+          "uscenti_totali": 2048,
+          "entranti_totali": 1461,
+          "saldo_netto": -587,
+          "auto_contenimento_pct": 51.5,
+          "n_destinazioni": 34,
+          "n_origini": 69
+        },
+        "beni_culturali_mic": {
+          "n_beni_immobili": 5,
+          "n_visitabili": 5,
+          "n_con_coordinate": 5,
+          "n_senza_coordinate": 0,
+          "pct_con_foto": 80,
+          "pct_con_descrizione": 100,
+          "beni_per_1000_ab": 0.41,
+          "snapshot_date": "2026-12-13"
+        },
+        "morfologia_cnr": {
+          "elev_min": 1,
+          "elev_max": 636,
+          "elev_mean": 72,
+          "slope_mean": 6.8,
+          "slope_gt15_pct": 18.9,
+          "aspect_dom": "SE",
+          "solar_mean": 2034
+        },
+        "quotazioni_omi": {
+          "n_zone": 4,
+          "residenziale_min": 1200,
+          "residenziale_medio": 1718.8,
+          "residenziale_max": 2450,
+          "sup_mista": false,
+          "zona_piu_cara": "E2",
+          "zona_piu_cara_valore": 2450
+        }
+      }
+    },
+    {
+      "istat": "049006",
+      "nome": "Castagneto Carducci",
+      "posizione": "costa e collina",
+      "sito": "https://www.cruscottosanvincenzo.it",
+      "parziale": true,
+      "scaricatoIl": "2026-12-22",
+      "kpi": {
+        "anagrafica": {
+          "istat": "049006",
+          "nome": "Castagneto Carducci",
+          "provincia_sigla": "LI",
+          "regione": "Toscana"
+        },
+        "demografia": {
+          "popolazione": 8639,
+          "eta_media": 48.6,
+          "indice_vecchiaia": 263.6
+        },
+        "ambiente": {
+          "raccolta_differenziata_pct": 41.35,
+          "rifiuti_kg_per_abitante": 1030
+        }
+      }
+    }
+  ]
+}

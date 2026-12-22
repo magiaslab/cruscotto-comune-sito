@@ -210,7 +210,7 @@ export const LEZIONI: Lezione[] = [
         titolo: "Apertura",
         durataMinuti: 10,
         consegna:
-          "Proietta un KPI reale del cruscotto: intensità turistica 226,6 per 100 abitanti. Chiedi: «Che cosa significa esattamente? Che cosa NON significa?» Lascia sbagliare. Quasi sempre qualcuno dirà «ci sono 226 turisti per ogni abitante», che è falso: sono presenze annue, non persone contemporaneamente presenti.",
+          "Proietta un KPI reale del cruscotto: indice di turisticità 299,3 per 100 abitanti (San Vincenzo, 2025). Chiedi: «Che cosa significa esattamente? Che cosa NON significa?» Lascia sbagliare. Quasi sempre qualcuno dirà «ci sono 299 turisti ogni 100 abitanti», che è falso: sono posti letto (18.980 divisi per 6.342 residenti), non persone.",
       },
       {
         titolo: "Mini-lezione",
@@ -222,7 +222,7 @@ export const LEZIONI: Lezione[] = [
         titolo: 'Attività A — "Tre comuni"',
         durataMinuti: 30,
         consegna:
-          "A coppie. Scegliere tre comuni comparabili (criteri scritti sulla scheda) e confrontare cinque indicatori: popolazione, reddito mediano, raccolta differenziata, consumo di suolo, copertura FTTH. Compilare la tabella e scrivere una frase di commento per ciascun indicatore. La frase deve contenere il periodo del dato.",
+          "A coppie. Scegliere tre comuni comparabili (criteri scritti sulla scheda) e confrontare cinque indicatori: popolazione, reddito medio, raccolta differenziata, consumo di suolo, copertura FTTH. Compilare la tabella e scrivere una frase di commento per ciascun indicatore. La frase deve contenere il periodo del dato.",
       },
       {
         titolo: 'Attività B — "Il KPI ingannevole"',
@@ -235,6 +235,11 @@ export const LEZIONI: Lezione[] = [
         durataMinuti: 20,
         consegna:
           "Si leggono ad alta voce i titoli migliori. La domanda che chiude ogni lettura è sempre la stessa: «che cosa hai dovuto togliere per renderlo tendenzioso?» Quasi sempre: il denominatore, il periodo, o il confronto.",
+      },
+      {
+        titolo: "Chiusura",
+        durataMinuti: 10,
+        consegna: "Leggi la frase da portare a casa e assegna il compito.",
       },
     ],
     discipline: [
@@ -252,7 +257,7 @@ export const LEZIONI: Lezione[] = [
     chiusura:
       "Ogni numero ha un denominatore. Se non lo trovi, non è un numero: è uno slogan.",
     compitoCasa:
-      "Portare un grafico trovato online che secondo lo studente usa una delle quattro trappole, e scrivere quale.",
+      "Cominciare il data report con il modello: la domanda, tre numeri con anno e fonte, il confronto. Chi vuole porta anche un grafico che usa una delle quattro trappole.",
     cosePuoAndareStorto: [
       "Gli studenti scelgono comuni non comparabili (il proprio contro Milano). Non correggerlo subito: lascia fare il confronto e poi chiedi che cosa hanno imparato.",
       "Un indicatore non è disponibile per uno dei tre comuni. Ottimo: è un dato mancante, si annota e si porta alla lezione 4.",
@@ -275,7 +280,7 @@ export const LEZIONI: Lezione[] = [
           ],
           righeEtichette: [
             "Popolazione",
-            "Reddito mediano",
+            "Reddito medio",
             "Raccolta differenziata (%)",
             "Consumo di suolo",
             "Copertura FTTH (%)",
@@ -335,6 +340,11 @@ export const LEZIONI: Lezione[] = [
         consegna:
           "La classe decide se inviarla davvero. Consigliamo di farlo, con la firma del docente o del dirigente. Spiega che cosa succede dopo: 30 giorni, una risposta, un rifiuto motivato o il silenzio. Qualunque cosa arrivi, sarà materiale della lezione 8.",
       },
+      {
+        titolo: "Chiusura",
+        durataMinuti: 10,
+        consegna: "Leggi la frase da portare a casa e assegna il compito.",
+      },
     ],
     discipline: [
       "Diritto ed economia",
@@ -346,11 +356,11 @@ export const LEZIONI: Lezione[] = [
       "Valutare la qualità di un dato, distinguere obblighi di pubblicazione e diritto di accesso, scrivere una richiesta di accesso civico generalizzato corretta.",
     intro: "Il dato che manca. La classe valuta la qualità di un dato su quattro criteri: completezza, accuratezza, tempestività, coerenza. Distingue gli obblighi di pubblicazione dal diritto di accesso, spiega che cos'è l'accesso civico generalizzato e chi può esercitarlo, scrive una richiesta corretta e la indirizza all'ufficio giusto. Serve il modello di richiesta, il sito del proprio comune, sezione Amministrazione trasparente, e l'elenco dei dati mancanti raccolto nelle lezioni precedenti. Durata: 120 minuti.",
     materialiLezione:
-      "Proiettore · modello di richiesta (file 05-modelli-e-kit.md) · sito del proprio comune, sezione Amministrazione trasparente · scheda studente 4.",
+      "Proiettore · modello di richiesta (pacchetto docente) · sito del proprio comune, sezione Amministrazione trasparente · scheda studente 4.",
     chiusura:
       "I dati che mancano non sono un destino. Sono una richiesta che nessuno ha ancora scritto.",
     compitoCasa:
-      "Ciascuno scrive dieci righe: qual è il dato che vorrei esistesse sul mio comune e che cosa cambierebbe se ci fosse.",
+      "Completare il data report con la parte «che cosa manca e a chi lo abbiamo chiesto». È il prodotto finale del binario A.",
     cosePuoAndareStorto: [
       "La classe sceglie una richiesta troppo vaga («tutti i dati del comune»). Rimandala indietro: una richiesta generica è la più facile da rifiutare.",
       "Qualcuno propone di chiedere dati personali (per esempio l'elenco dei residenti). È l'occasione perfetta per parlare dei limiti: il diritto di accesso finisce dove comincia la protezione dei dati personali.",
@@ -423,9 +433,9 @@ export const LEZIONI: Lezione[] = [
       },
       {
         titolo: "Attività 1 — Il fork",
-        durataMinuti: 30,
+        durataMinuti: 25,
         consegna:
-          "Dal profilo GitHub del docente, proiettato: fork di github.com/magiaslab/cruscotto-comune. Mentre si fa, chiedi a voce cosa vedono: il numero di fork, la licenza, l'ultimo commit, il file README. Sono tutte informazioni che nella lezione 1 avrebbero chiamato «metadati».",
+          "Dal profilo GitHub del docente, proiettato, con un ruolo per ogni gruppo: fork di github.com/magiaslab/cruscotto-comune. Mentre si fa, chiedi a voce cosa vedono: il numero di fork, la licenza, l'ultimo commit, il file README. Sono tutte informazioni che nella lezione 1 avrebbero chiamato «metadati».",
       },
       {
         titolo: "Attività 2 — Il deploy",
@@ -435,9 +445,20 @@ export const LEZIONI: Lezione[] = [
       },
       {
         titolo: "Attività 3 — Lo smoke test",
-        durataMinuti: 20,
+        durataMinuti: 15,
         consegna:
           "Apri https://NOME-PROGETTO.vercel.app/api/kpi e guarda la risposta. È testo, non un sito: è il modo in cui il programma parla con altri programmi. Poi apri il sito vero. Domanda: «Di che comune è questo cruscotto?» La risposta è che non è di nessuno: è la configurazione di default.",
+      },
+      {
+        titolo: "Confronto",
+        durataMinuti: 10,
+        consegna:
+          "Ogni gruppo legge una delle tre cose che non riguardano il proprio comune. Da questo momento la classe ha un sito pubblico: dillo, e di' anche che comporta delle responsabilità.",
+      },
+      {
+        titolo: "Chiusura",
+        durataMinuti: 10,
+        consegna: "Leggi la frase da portare a casa e assegna il compito.",
       },
     ],
     discipline: [
@@ -457,6 +478,7 @@ export const LEZIONI: Lezione[] = [
     cosePuoAndareStorto: [
       "github.com bloccato dal filtro scolastico. Non c'è workaround pulito. Prevenilo con il referente IT; se succede lo stesso, usa la registrazione di riserva e sposta il fork a casa.",
       "Build fallita. Leggi il log insieme alla classe invece di nasconderlo. Le cause più comuni sono il nome del progetto già usato e limiti dell'account gratuito.",
+      "Build fallita per tempo scaduto. Durante la build il template chiede i dati alle fonti: se una è ferma, può bloccarsi. Riprova con Redeploy più tardi e intanto lavora sul cruscotto di San Vincenzo.",
       "Il deploy ci mette più del previsto. Ecco perché la scheda studente ha una parte da compilare durante l'attesa.",
       "Uno studente chiede se può farlo dal suo account. Rispondi di no, e spiega perché: i termini di servizio (13 anni per GitHub, 16 per Vercel) e la responsabilità di quello che si pubblica.",
     ],
@@ -527,13 +549,19 @@ export const LEZIONI: Lezione[] = [
         titolo: "Attività 2 — La configurazione vera",
         durataMinuti: 35,
         consegna:
-          "Si mettono insieme i pezzi in config/comune.json (copiato da config/comune.example.json). Si valida il file con un validatore JSON prima di salvarlo. Commit. Vercel ricostruisce da solo.",
+          "Si mettono insieme i pezzi in config/comune.json (copiato da config/comune.example.json). Strada semplice: il configuratore produce il file già valido. Strada avanzata: si scrive a mano e si valida. Poi il docente carica il file dal proprio account. Vercel ricostruisce da solo.",
       },
       {
         titolo: "Attività 3 — Gli interruttori",
         durataMinuti: 20,
         consegna:
           "Guardate insieme la lista features e decidete quali spegnere. Regola d'oro: un modulo acceso senza i dati giusti è peggio di un modulo spento. Un pannello vuoto o con dati di un altro comune fa danno alla credibilità di tutto il cruscotto.",
+      },
+      {
+        titolo: "Confronto",
+        durataMinuti: 10,
+        consegna:
+          "Aprite il cruscotto aggiornato e riprendete l'elenco delle cose che non andavano nella lezione 5: quante sono state risolte?",
       },
     ],
     discipline: [
@@ -546,7 +574,7 @@ export const LEZIONI: Lezione[] = [
       "Leggere e modificare JSON, trovare codice ISTAT e catastale, decidere quali moduli accendere, citare il progetto originale.",
     intro: "Configurare l'identità del comune. Il programma non sa niente di nessun comune. Sa leggere un file e comportarsi di conseguenza. Cambiare la configurazione non è «programmare meno»: è il modo giusto di far funzionare la stessa cosa in ottomila posti diversi. La classe trova il codice ISTAT, il codice catastale e le coordinate, decide quali moduli hanno senso per il proprio territorio e riconosce l'obbligo di citare il progetto originale. Prerequisito: lezione 5, cruscotto già online. Durata: 120 minuti.",
     materialiLezione:
-      "Proiettore · un dispositivo per gruppo · scheda studente 6 · un validatore JSON online · config/comune.example.json proiettato.",
+      "Proiettore · un dispositivo per gruppo · scheda studente 6 · il configuratore di questo sito (controlla gli errori) o un validatore JSON · config/comune.example.json proiettato.",
     chiusura:
       "Confrontate con le tre cose che non vanno bene annotate nella lezione 5: quante sono state risolte?",
     compitoCasa:
@@ -643,6 +671,11 @@ export const LEZIONI: Lezione[] = [
         durataMinuti: 20,
         consegna:
           "Si mette in comune tutto. Poi la decisione più importante della lezione: che cosa facciamo con quello che abbiamo trovato? Se è un errore di configurazione → si corregge. Se è un errore del programma o della fonte → si apre una issue sul repository originale.",
+      },
+      {
+        titolo: "Chiusura",
+        durataMinuti: 5,
+        consegna: "Leggi la frase da portare a casa e assegna il compito.",
       },
     ],
     discipline: [
