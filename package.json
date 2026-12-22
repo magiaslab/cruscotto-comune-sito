@@ -7,7 +7,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "scuola:kit": "node scripts/scuola-kit.mjs",
+    "scuola:documenti": "python3 scripts/scuola-documenti.py"
   },
   "engines": {
     "node": ">=20.9.0"

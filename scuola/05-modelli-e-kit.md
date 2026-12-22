@@ -118,6 +118,7 @@ Da fare **una settimana prima**, non la mattina stessa.
 - [ ] Autenticazione a due fattori configurata, e il secondo fattore è **con me** il giorno della
       lezione
 - [ ] Account Vercel attivo e collegato a GitHub
+- [ ] Uso dei contenuti per l'addestramento di IA disattivato nelle impostazioni del team Vercel
 - [ ] Nome del progetto Vercel deciso in anticipo
 
 ### Prova generale
@@ -142,6 +143,9 @@ Da fare **una settimana prima**, non la mattina stessa.
 **Perché esiste.** In aula la rete cade, i portali istituzionali vanno in manutenzione e le API
 rispondono con un errore proprio mentre venticinque persone guardano lo schermo. Il kit si prepara
 il giorno prima e rende ogni lezione del binario A indipendente dalla connessione.
+
+**Prima strada, un minuto.** La pagina `/scuola/kit` ha già la tabella con quindici indicatori per tre
+comuni, in CSV e in stampa, e la genera per gli altri comuni. Quello che segue serve solo se vuoi un kit più ricco.
 
 ### Che cosa contiene
 

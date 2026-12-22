@@ -182,7 +182,7 @@ export const GLOSSARIO: GlossarioVoce[] = [
     termine: "Mediana",
     id: "mediana",
     definizione:
-      "Il valore che sta esattamente a metà: metà dei casi sta sotto, metà sopra. Il cruscotto mostra il reddito mediano perché la media verrebbe spostata da pochi valori molto grandi.",
+      "Il valore che sta esattamente a metà: metà dei casi sta sotto, metà sopra. Attenzione: il cruscotto mostra il reddito medio, che pochi valori molto grandi possono spostare verso l'alto.",
     lezione: 3,
   },
   {

@@ -107,7 +107,7 @@ riesce a rispondere, scrivere che non è stato possibile: è una risposta valida
 
 ## Collegamenti
 
-Educazione civica (cittadinanza digitale) · italiano · informatica · DigComp 2.2 area 1.1 e 1.2.
+Educazione civica (cittadinanza digitale) · italiano · informatica · DigComp area 1.1 e 1.2.
 
 ---
 
@@ -235,7 +235,7 @@ che ci sono e tre che non ci sono.
 
 ## Collegamenti
 
-Geografia · statistica · educazione civica · informatica · DigComp 2.2 area 1.1, 1.2, 1.3.
+Geografia · statistica · educazione civica · informatica · DigComp area 1.1, 1.2, 1.3.
 
 ---
 
@@ -303,10 +303,10 @@ cruscotto di San Vincenzo e cruscotti di altri comuni (o kit dati offline).
 ## Svolgimento
 
 **Apertura — 10 minuti.**
-Proietta un KPI reale del cruscotto: *intensità turistica 226,6 per 100 abitanti*. Chiedi:
+Proietta un KPI reale del cruscotto: *indice di turisticità 299,3 per 100 abitanti* (San Vincenzo, 2025). Chiedi:
 *«Che cosa significa esattamente? Che cosa NON significa?»* Lascia sbagliare. Quasi sempre qualcuno
-dirà «ci sono 226 turisti per ogni abitante», che è falso: sono presenze annue, non persone
-contemporaneamente presenti. È l'errore su cui si costruisce tutta la lezione.
+dirà «ci sono 299 turisti ogni 100 abitanti», che è falso: sono posti letto (18.980 divisi per 6.342
+residenti), non persone. È l'errore su cui si costruisce tutta la lezione.
 
 **Mini-lezione — 25 minuti.**
 
@@ -319,9 +319,9 @@ leggibile: *numeratore* (che cosa conto), *denominatore* (su che cosa lo divido)
 1. **Percentuali su numeri piccoli.** In un comune di 6.000 abitanti, «+10% di nuove imprese» può
    voler dire tre partite IVA. La percentuale nasconde la dimensione: chiedi sempre il valore
    assoluto accanto.
-2. **Media contro mediana.** Il cruscotto mostra il reddito **mediano** — la metà guadagna meno,
-   la metà di più. La media sarebbe più alta e meno informativa, perché due redditi molto grandi la
-   spostano. Esempio da lavagna: dieci persone, nove prendono 20.000 e una 500.000. Media 68.000,
+2. **Media contro mediana.** Il cruscotto mostra il reddito **medio**. La mediana, cioè il valore
+   che divide a metà i contribuenti, sarebbe spesso più informativa, perché pochi redditi molto grandi
+   spostano la media. Esempio da lavagna: dieci persone, nove prendono 20.000 e una 500.000. Media 68.000,
    mediana 20.000. Quale racconta meglio il paese?
 3. **L'asse troncato.** Un grafico che parte da 45% invece che da 0% trasforma una variazione di
    due punti in una montagna. Mostrane uno, poi lo stesso ridisegnato bene.
@@ -334,7 +334,7 @@ criteri *prima* di scegliere è metà del lavoro.
 
 **Attività A — 30 minuti — "Tre comuni".**
 A coppie. Scegliere tre comuni comparabili (criteri scritti sulla scheda) e confrontare cinque
-indicatori: popolazione, reddito mediano, raccolta differenziata, consumo di suolo, copertura FTTH.
+indicatori: popolazione, reddito medio, raccolta differenziata, consumo di suolo, copertura FTTH.
 Compilare la tabella e scrivere una frase di commento per ciascun indicatore. La frase deve
 contenere il periodo del dato.
 
@@ -364,13 +364,13 @@ periodo, o il confronto.
 
 ## Compito
 
-Portare un grafico trovato online che secondo lo studente usa una delle quattro trappole, e
-scrivere quale.
+Cominciare il data report con il modello (`/scuola/data-report`): la domanda, tre numeri con anno e
+fonte, il confronto. Chi vuole porta anche un grafico che usa una delle quattro trappole.
 
 ## Collegamenti
 
 Matematica e statistica · italiano (testo argomentativo) · educazione civica · arte e immagine
-(visualizzazione) · DigComp 2.2 area 1.2 e 3.1.
+(visualizzazione) · DigComp area 1.2 e 3.1.
 
 ---
 
@@ -385,7 +385,7 @@ Matematica e statistica · italiano (testo argomentativo) · educazione civica �
 | Indicatore | Comune 1 …………… | Comune 2 …………… | Comune 3 …………… | Anno del dato |
 |---|---|---|---|---|
 | Popolazione | | | | |
-| Reddito mediano | | | | |
+| Reddito medio | | | | |
 | Raccolta differenziata (%) | | | | |
 | Consumo di suolo | | | | |
 | Copertura FTTH (%) | | | | |
@@ -514,13 +514,13 @@ lezione 8.
 
 ## Compito
 
-Ciascuno scrive dieci righe: *qual è il dato che vorrei esistesse sul mio comune e che cosa
-cambierebbe se ci fosse*.
+Completare il data report con la parte «che cosa manca e a chi lo abbiamo chiesto». È il prodotto
+finale del binario A.
 
 ## Collegamenti
 
 Diritto ed economia · educazione civica (Costituzione, trasparenza) · italiano (testo funzionale) ·
-DigComp 2.2 area 1.3 e 2.
+DigComp area 1.3 e 2.
 
 ---
 

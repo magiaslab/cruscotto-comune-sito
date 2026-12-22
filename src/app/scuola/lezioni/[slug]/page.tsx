@@ -70,6 +70,11 @@ export default async function Page({
       </h1>
       <p className="text-[var(--pa-muted)]">{lezione.durataMinuti} minuti</p>
       <p>{lezione.intro}</p>
+      <p className="no-print flex flex-wrap gap-x-5">
+        <Link href={`/scuola/lezioni/${lezione.slug}/docente`} className="inline-flex min-h-11 items-center">Due moduli da 55 minuti</Link>
+        <Link href={`/scuola/lezioni/${lezione.slug}/slide`} className="inline-flex min-h-11 items-center">Slide</Link>
+        <Link href={`/scuola/studenti/${lezione.numero}`} className="inline-flex min-h-11 items-center">Pagina studenti</Link>
+      </p>
       <h2 className="guide-h2">Obiettivi</h2>
       <p>Al termine della lezione lo studente sa:</p>
       <ul>
@@ -118,7 +123,7 @@ export default async function Page({
           <li key={d}>{d}</li>
         ))}
       </ul>
-      <h2 className="guide-h2">DigComp 2.2</h2>
+      <h2 className="guide-h2">DigComp</h2>
       <ul>
         {lezione.digcomp.map((d) => (
           <li key={d}>{d}</li>

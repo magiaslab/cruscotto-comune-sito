@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ScuolaChrome } from "@/components/scuola/ScuolaChrome";
 import {
   KIT_OFFLINE,
@@ -9,7 +10,7 @@ import {
 export const metadata = scuolaPageMetadata({
   title: "Materiali didattici",
   description:
-    "Guide, schede studente, rubrica, glossario e modelli del percorso Scuola. Formati aperti, licenza CC BY-SA 4.0. I file stanno su GitHub, non in questa cartella pubblica.",
+    "Guide, schede studente, rubrica, glossario e modelli del percorso Scuola. Formati aperti, licenza CC BY-SA 4.0. PDF e Word da scaricare qui.",
   path: "/scuola/materiali",
 });
 
@@ -35,11 +36,8 @@ export default function Page() {
         Materiali didattici
       </h1>
       <p>
-        Kit completo per il docente: guida, otto lezioni con schede studente,
-        rubrica, glossario, modelli di accesso civico e kit dati offline. Finché
-        non esiste una GitHub Release con PDF/ODT, i download puntano ai file
-        Markdown sul repository. Il formato è dichiarato nel testo di ogni link.
-        Nessun file viene servito da questa cartella <code>public/</code>.
+        Guida, lezioni, rubrica, glossario e modelli in PDF, serviti da questo sito: si aprono anche se la scuola
+        blocca GitHub. Le schede e il pacchetto docente sono in Word, così si possono modificare.
       </p>
       <div className="not-prose grid gap-3 sm:grid-cols-2">
         {MATERIALI.map((m) => (
@@ -56,6 +54,14 @@ export default function Page() {
               <a href={m.url} rel="noopener noreferrer">
                 Apri {m.notaLink}
               </a>
+              {m.sorgente ? (
+                <>
+                  {" · "}
+                  <a href={m.sorgente} rel="noopener noreferrer">
+                    sorgente su GitHub
+                  </a>
+                </>
+              ) : null}
             </p>
           </article>
         ))}
@@ -104,8 +110,7 @@ export default function Page() {
       </div>
       <p>{KIT_OFFLINE.regola}</p>
       <p>
-        Istruzioni complete nel file modelli-kit, card «Modelli, checklist e kit
-        dati offline» in questa pagina (Markdown su GitHub).
+        <Link href="/scuola/kit">Apri il kit dati</Link>
       </p>
     </ScuolaChrome>
   );

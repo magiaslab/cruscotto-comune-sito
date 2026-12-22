@@ -101,8 +101,7 @@ export default function Page() {
 
         <h2 className="guide-h2">Materiali</h2>
         <p>
-          Guide, schede studente, rubrica, glossario e modelli. Formati aperti
-          (Markdown su GitHub). Licenza {SCUOLA_LICENZA.nome}:{" "}
+          Guide, schede studente, rubrica, glossario e modelli, in PDF e Word. Licenza {SCUOLA_LICENZA.nome}:{" "}
           {SCUOLA_LICENZA.spiegazione}
         </p>
         <ul>
