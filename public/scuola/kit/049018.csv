@@ -58,6 +58,9 @@ ambiente;superficie_kmq;33,276
 ambiente;consumo_suolo_pct;13,13
 ambiente;raccolta_differenziata_pct;47,85
 ambiente;rifiuti_kg_per_abitante;1380
+ambiente;anno_suolo;2024
+ambiente;anno_differenziata;2024
+ambiente;anno_rifiuti;2024
 aria_ispra;ha_stazione;false
 turismo;anno;2025
 turismo;totale_strutture;1137
@@ -100,6 +103,7 @@ imprese_asia;ul_per_1000_ab;109,9
 sanita_mds;n_farmacie;2
 sanita_mds;n_parafarmacie;1
 sanita_mds;farmacie_per_1000_ab;0,32
+sanita_mds;data_farmacie;22/12/2026
 pendolarismo;anno;2021
 pendolarismo;uscenti_totali;1034
 pendolarismo;entranti_totali;988

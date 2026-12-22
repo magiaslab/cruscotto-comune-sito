@@ -34,10 +34,10 @@ type Indicatore = {
 export const INDICATORI: Indicatore[] = [
   { id: "popolazione", gruppo: "demografia", campo: "popolazione", nome: "Popolazione", unita: "", periodo: "riferimento", produttore: "ISTAT", base: true },
   { id: "reddito", gruppo: "redditi_mef", campo: "reddito_medio_eur", nome: "Reddito medio", unita: "€", periodo: "anno_fiscale", produttore: "MEF", base: true },
-  { id: "differenziata", gruppo: "ambiente", campo: "raccolta_differenziata_pct", nome: "Raccolta differenziata", unita: "%", produttore: "ISPRA", base: true },
-  { id: "suolo", gruppo: "ambiente", campo: "consumo_suolo_pct", nome: "Consumo di suolo", unita: "%", produttore: "ISPRA", base: true },
+  { id: "differenziata", gruppo: "ambiente", campo: "raccolta_differenziata_pct", nome: "Raccolta differenziata", unita: "%", periodo: "anno_differenziata", produttore: "ISPRA", base: true },
+  { id: "suolo", gruppo: "ambiente", campo: "consumo_suolo_pct", nome: "Consumo di suolo", unita: "%", periodo: "anno_suolo", produttore: "ISPRA", base: true },
   { id: "ftth", gruppo: "banda_larga_agcom", campo: "copertura_ftth_pct", nome: "Copertura fibra (FTTH)", unita: "%", periodo: "data_rilevazione", produttore: "AGCOM", base: true },
-  { id: "rifiuti", gruppo: "ambiente", campo: "rifiuti_kg_per_abitante", nome: "Rifiuti per abitante", unita: "kg", produttore: "ISPRA" },
+  { id: "rifiuti", gruppo: "ambiente", campo: "rifiuti_kg_per_abitante", nome: "Rifiuti per abitante", unita: "kg", periodo: "anno_rifiuti", produttore: "ISPRA" },
   { id: "eta", gruppo: "demografia", campo: "eta_media", nome: "Età media", unita: "anni", periodo: "riferimento", produttore: "ISTAT" },
   { id: "nati", gruppo: "demografia", campo: "nati", nome: "Nati nell'anno", unita: "", periodo: "anno_dinamica", produttore: "ISTAT" },
   { id: "morti", gruppo: "demografia", campo: "morti", nome: "Morti nell'anno", unita: "", periodo: "anno_dinamica", produttore: "ISTAT" },
@@ -46,7 +46,7 @@ export const INDICATORI: Indicatore[] = [
   { id: "letti", gruppo: "turismo", campo: "indice_turisticita_per_100ab", nome: "Posti letto turistici ogni 100 abitanti", unita: "", periodo: "anno", produttore: "ISTAT" },
   { id: "auto", gruppo: "veicoli_aci", campo: "tasso_motorizzazione_per_1000_ab", nome: "Auto ogni 1.000 abitanti", unita: "", periodo: "anno", produttore: "ACI" },
   { id: "scuole", gruppo: "scuole_miur", campo: "n_scuole", nome: "Plessi scolastici", unita: "", periodo: "anno_scolastico", produttore: "Ministero dell'Istruzione" },
-  { id: "farmacie", gruppo: "sanita_mds", campo: "n_farmacie", nome: "Farmacie", unita: "", produttore: "Ministero della Salute" },
+  { id: "farmacie", gruppo: "sanita_mds", campo: "n_farmacie", nome: "Farmacie", unita: "", periodo: "data_farmacie", produttore: "Ministero della Salute" },
 ];
 
 export type Valore = { testo: string; numero: number | null; periodo: string };

@@ -81,7 +81,7 @@ export const PACCHETTO: Documento[] = [
     paragrafi: [
       "Oggetto: siti da rendere raggiungibili per la classe [CLASSE], dal [DATA].",
       "Per un'attività didattica chiedo di verificare dalla rete degli studenti, non da quella della segreteria, che si aprano questi siti:",
-      "Per tutte le lezioni: cruscottocomune.it, cruscottosanvincenzo.it, dati.gov.it, istat.it, isprambiente.it, openstreetmap.org.",
+      "Per tutte le lezioni: cruscottocomune.it, cruscottosanvincenzo.it, cruscotto-italia.dati.gov.it, dati.gov.it, istat.it, isprambiente.it, openstreetmap.org.",
       "Solo per la parte di costruzione, dal dispositivo del docente: github.com, vercel.com e gli indirizzi che finiscono in vercel.app. Questi ultimi servono anche agli studenti, per vedere il sito pubblicato.",
       "Dispositivi: [NUMERO E TIPO]. Aula: [AULA]. Orario: [ORARIO].",
       "Se qualcosa non si può sbloccare, mi basta saperlo entro [DATA]: uso i materiali scaricati.",

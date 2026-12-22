@@ -66,6 +66,11 @@ citando la fonte), **ODbL** (fai quello che vuoi, ma se ridistribuisci lo fai co
 licenza — è quella di OpenStreetMap). E una regola: *se la licenza non è scritta da nessuna parte,
 il dato non è riusabile*, anche se è online.
 
+**Esempio guidato, prima dell'attività.** Aprite insieme
+`https://cruscotto-italia.dati.gov.it/data/demografia/049018.json`: è la popolazione di San Vincenzo.
+`_source` dice chi conta, `_riferimento` a quando si riferisce, `popolazione_totale` è il numero. La licenza
+(CC BY 4.0) è nella pagina delle API, `https://cruscotto-italia.dati.gov.it/api.html`. Se la rete cade, usate il CSV del kit.
+
 **Attività — 55 minuti — "Caccia al dato".**
 A coppie. Consegna sulla scheda studente 1.
 

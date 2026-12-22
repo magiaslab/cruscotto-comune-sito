@@ -296,7 +296,7 @@ export const REQUISITI_RETE = {
     },
     {
       host: "cruscotto-italia.dati.gov.it",
-      perche: "MCP AgID / Cruscotto Italia, KPI comunali.",
+      perche: "Cruscotto Italia (AgID): dati comunali e file dell'API usati nelle lezioni 1 e 7.",
     },
   ],
   consiglio:
